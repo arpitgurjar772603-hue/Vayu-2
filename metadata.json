@@ -1,0 +1,6 @@
+{
+  "name": "Vayu",
+  "description": "Personal voice and screen control agent for Android with multi-provider failover, Live mode, smart planner, floating overlay, and customizable cursor animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

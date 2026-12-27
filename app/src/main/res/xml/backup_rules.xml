@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="vayu_keystore_secrets.xml" />
+    <exclude domain="sharedpref" path="vayu_encrypted_keys.xml" />
+    <exclude domain="database" path="vayu_agent.db" />
+</full-backup-content>

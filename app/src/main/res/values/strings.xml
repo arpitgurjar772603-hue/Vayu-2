@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Vayu</string>
+    <string name="accessibility_service_label">Vayu Screen Control</string>
+    <string name="accessibility_service_description">Lets Vayu read the visible screen structure, capture screenshots, and perform taps, swipes, typing, and navigation only when you ask it to act.</string>
+    <string name="tile_label">Vayu Agent</string>
+    <string name="notification_channel_name">Vayu Agent Session</string>
+    <string name="notification_channel_desc">Shows when Vayu is listening, thinking, or controlling the screen, with a quick Stop button.</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="privacy_free_tier_notice">On free Gemini tiers, Google may use submitted screens and audio to improve its products. Avoid using banking or sensitive accounts while the agent is active.</string>
+    <string name="onboarding_tagline">Talk to your phone. It does the rest.</string>
+</resources>
